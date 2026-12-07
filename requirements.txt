@@ -1,0 +1,4 @@
+# RP Redeemer Bot — requirements.
+# python-telegram-bot 22.x is REQUIRED (same as the other Nexa bots).
+python-telegram-bot>=22,<23
+httpx>=0.28
